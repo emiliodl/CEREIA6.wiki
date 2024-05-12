@@ -24,4 +24,17 @@ Características: Armazenamento de dados em memória com alta velocidade de aces
 
 ## Padrões de Projeto
 
+O Modelo-Visão-Controlador (MVC) é um padrão de arquitetura de software que separa a aplicação em três componentes principais, ideal para organizar e gerenciar sistemas complexos como o descrito para auxiliar médicos na escolha de estudos clínicos baseados em informações clínicas de pacientes.
+
+Modelo (Model): Este componente gerencia os dados e as regras de negócio da aplicação. No contexto da aplicação médica, o modelo seria responsável por armazenar e manipular dados como informações do paciente, dados de estudos clínicos, e realizar operações como o filtragem de estudos com base nos critérios médicos fornecidos.
+
+Visão (View): Representa a interface de usuário, onde os dados são apresentados ao usuário de forma visual. Na aplicação médica, isso incluiria as telas que mostram formulários para entrada de dados, listas de estudos clínicos recomendados e detalhes sobre cada estudo, como critérios de inclusão e exclusão.
+
+Controlador (Controller): Funciona como um intermediário entre o modelo e a visão. Ele recebe entradas dos usuários, processa-as (com a ajuda do modelo, quando necessário) e retorna a saída apropriada para a visão. No sistema em questão, o controlador gerenciaria ações como o recebimento dos dados clínicos inseridos pelo médico, a solicitação de atualizações de lista de estudos do modelo, e a passagem desses dados para a visão para exibição.
+
+A escolha do MVC para esta aplicação permite uma clara divisão entre como os dados são manipulados, como são apresentados ao usuário, e como as interações são controladas. Isso não só facilita a manutenção e a expansão futura do sistema como também ajuda a manter o código mais limpo e organizado. Além disso, a separação permite que múltiplas interfaces de usuário possam ser desenvolvidas sobre o mesmo modelo de negócios, proporcionando flexibilidade no design da interface sem afetar a lógica principal do aplicativo.
+
 ## Detalhes da Implementação
+### Detalhamento dos Módulos do CliniMatch
+- Cliente (Interface do Usuário)
+Descrição: O módulo Cliente no CliniMatch é uma aplicação web desenvolvida com o framework Streamlit, que apresenta uma interface reativa e dinâmica ao usuário. Este módulo é responsável pela apresentação dos dados e pela interação do usuário, incluindo a entrada de dados e visualização de recomendações de ensaios. Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interfaces de usuário em Python, com integração direta de elementos de machine learning e processamento de dados.
