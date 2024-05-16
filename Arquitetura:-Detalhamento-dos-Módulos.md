@@ -1,7 +1,6 @@
 # Detalhamento dos Módulos
 ## Camada de Visualização
-
-## Camada Lógica
+![image](https://github.com/emiliodl/CEREIA6/assets/116290320/57c4a091-b848-4cf3-bffe-9287ad29fba6)
 
 ## Camada de Dados
 **Descrição Geral**: A Camada de Dados do CliniMatch é fundamental para o desempenho e a escalabilidade do sistema. Ela é projetada para lidar com uma variedade de operações de dados, desde o armazenamento de informações de usuário até a gestão de dados complexos de ensaios e interações com a equipe de pesquisa. Esta camada garante a integridade, segurança e disponibilidade dos dados ao longo de todo o aplicativo.
