@@ -15,4 +15,4 @@ CliniMatch é uma plataforma web desenvolvida para otimizar a identificação e 
 
 # Documentação:
 * [Especificação dos requisitos de software](https://docs.google.com/document/d/1mf0he24LI5Oiyjyt0W0FcDahKBUFMP8I4UrQnLo9M4s/edit)
-* [Product Backlog]
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1G29B_Hi0qpqa4NiwIRAGjtbr8fZStTV629LqTuFmiQY/edit#gid=0)
